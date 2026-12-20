@@ -1,7 +1,7 @@
 {
   "metadata": {
     "last_status": false,
-    "last_updated": "2026-12-20T04:01Z"
+    "last_updated": "2026-12-20T09:01Z"
   },
   "history": [
     {
@@ -3958,6 +3958,15 @@
       "ok": false,
       "tests": {
         "EMODnet Monitor": "EMODnet monitor reports an issue: Request Err: ConnectionError HTTPSConnectionPool(host='erddap.emodnet-physics.eu', port=443): Max retries exceeded with url: /erddap/ (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='erddap.emodnet-physics.eu', port=443): Read timed out. (read timeout=45)\"))",
+        "cent2": true
+      }
+    },
+    {
+      "attempt": 432,
+      "ts": "2026-12-20T09:01Z",
+      "ok": false,
+      "tests": {
+        "EMODnet Monitor": "EMODnet monitor reports an issue: Request Err: ConnectionError HTTPSConnectionPool(host='erddap.emodnet-physics.eu', port=443): Max retries exceeded with url: /erddap/index.html (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='erddap.emodnet-physics.eu', port=443): Read timed out. (read timeout=45)\"))",
         "cent2": true
       }
     }
