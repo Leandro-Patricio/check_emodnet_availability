@@ -1,7 +1,7 @@
 {
   "metadata": {
     "last_status": true,
-    "last_updated": "2026-12-29T23:01Z"
+    "last_updated": "2026-12-30T04:01Z"
   },
   "history": [
     {
@@ -4396,6 +4396,15 @@
     {
       "attempt": 480,
       "ts": "2026-12-29T23:01Z",
+      "ok": true,
+      "tests": {
+        "EMODnet Monitor": true,
+        "cent2": true
+      }
+    },
+    {
+      "attempt": 481,
+      "ts": "2026-12-30T04:01Z",
       "ok": true,
       "tests": {
         "EMODnet Monitor": true,
