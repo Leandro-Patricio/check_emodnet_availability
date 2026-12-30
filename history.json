@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_status": true,
-    "last_updated": "2026-12-30T04:01Z"
+    "last_status": false,
+    "last_updated": "2026-12-30T09:01Z"
   },
   "history": [
     {
@@ -4408,6 +4408,15 @@
       "ok": true,
       "tests": {
         "EMODnet Monitor": true,
+        "cent2": true
+      }
+    },
+    {
+      "attempt": 482,
+      "ts": "2026-12-30T09:01Z",
+      "ok": false,
+      "tests": {
+        "EMODnet Monitor": "EMODnet monitor returned HTTP 502.",
         "cent2": true
       }
     }
