@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_status": true,
-    "last_updated": "2027-01-01T14:01Z"
+    "last_status": false,
+    "last_updated": "2027-01-01T19:05Z"
   },
   "history": [
     {
@@ -4521,6 +4521,17 @@
       "tests": {
         "EMODnet Monitor": true,
         "cent2": true
+      }
+    },
+    {
+      "attempt": 494,
+      "ts": "2027-01-01T19:05Z",
+      "ok": false,
+      "tests": {
+        "EMODnet Monitor": true,
+        "cent2": "500 Server Error",
+        "form": "Timeout",
+        "CETR": "Timeout"
       }
     }
   ]
