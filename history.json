@@ -1,7 +1,7 @@
 {
   "metadata": {
     "last_status": false,
-    "last_updated": "2027-01-01T23:02Z"
+    "last_updated": "2027-01-02T04:04Z"
   },
   "history": [
     {
@@ -4541,6 +4541,17 @@
       "tests": {
         "EMODnet Monitor": "Could not connect to the EMODnet monitor: HTTPSConnectionPool(host='monitor.emodnet.eu', port=443): Read timed out. (read timeout=60.0)",
         "cent2": true
+      }
+    },
+    {
+      "attempt": 496,
+      "ts": "2027-01-02T04:04Z",
+      "ok": false,
+      "tests": {
+        "EMODnet Monitor": true,
+        "cent2": "No data rows",
+        "form": "Timeout",
+        "CETR": "Timeout"
       }
     }
   ]
